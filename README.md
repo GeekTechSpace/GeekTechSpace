@@ -6,6 +6,9 @@ Sitio web de presentación para GeekTechSpace, un proyecto de **servicios inform
 
 - Modelo: prestación de servicios IT; no incluye tienda ni venta de productos.
 - Mercado inicial: España.
+- Modalidad: asistencia exclusivamente online.
+- Presupuestos: personalizados según cada solicitud; no se publican tarifas fijas.
+- Contacto: tradetry@protonmail.com.
 - Identidad visual: minimalista, clara y profesional.
 - Público: personas que necesitan ayuda con tareas informáticas cotidianas.
 
@@ -30,9 +33,9 @@ No requiere instalación ni dependencias:
 
 ## Antes de publicar
 
-- Sustituir `CONTACTO_PENDIENTE` en el enlace de correo de `index.html` por una dirección profesional real.
+- Verificar que `tradetry@protonmail.com` es la dirección definitiva y está preparada para recibir consultas.
 - Definir qué servicios se prestarán efectivamente, precios, horarios y cobertura geográfica.
-- Determinar si la asistencia será remota, presencial o ambas.
+- Confirmar el alcance de la asistencia online y las herramientas que se utilizarán.
 - Añadir los datos identificativos del titular/empresa y los textos legales aplicables en España (por ejemplo, aviso legal, privacidad y cookies cuando corresponda).
 - Si se incorpora un formulario, analítica, mapas, chat o herramientas de terceros, revisar las obligaciones de información, consentimiento y protección de datos antes de activarlos.
 
@@ -45,7 +48,7 @@ No requiere instalación ni dependencias:
 
 ## Estado
 
-Web estática de presentación en desarrollo. El contacto todavía es un marcador y no debe considerarse listo para producción.
+Web estática de presentación en desarrollo. El enlace de contacto ya utiliza `tradetry@protonmail.com`. La web sigue en desarrollo y requiere completar la información legal y operativa antes de publicarse.
 
 ## Licencia
 
