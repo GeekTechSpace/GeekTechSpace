@@ -1,18 +1,18 @@
 # GeekTechSpace
 
-Sitio web de presentación para GeekTechSpace, un proyecto de **servicios informáticos básicos dirigido al mercado español**. La comunicación y los contenidos de la web están en español.
+Sitio web de presentación de un **proyecto personal en fase de prueba**, relacionado con tecnología y soporte informático. La página está en español y se dirige visualmente al público de España.
 
-## Enfoque del proyecto
+## Estado actual
 
-- Modelo: prestación de servicios IT; no incluye tienda ni venta de productos.
-- Mercado inicial: España.
-- Modalidad: asistencia exclusivamente online.
-- Presupuestos: personalizados según cada solicitud; no se publican tarifas fijas.
-- Contacto: tradetry@protonmail.com.
-- Identidad visual: minimalista, clara y profesional.
-- Público: personas que necesitan ayuda con tareas informáticas cotidianas.
+- Proyecto personal, todavía no registrado como actividad o empresa.
+- Fase de demostración y desarrollo; no se ofrecen servicios comerciales.
+- No se aceptan solicitudes de clientes, encargos, contrataciones ni pagos.
+- Las áreas de servicio que aparecen son ilustrativas y no constituyen una oferta comercial.
+- No hay formulario de contacto ni llamada a contratar.
+- Correo del proyecto: tradetry@protonmail.com (no se utiliza actualmente para captar clientes).
+- La página incluye una sección de información legal provisional. Debe revisarse antes de hacer una publicación comercial o abrir la web a clientes.
 
-## Servicios presentados
+## Áreas ilustrativas
 
 - Puesta a punto básica de ordenadores.
 - Instalación y configuración de software y periféricos.
@@ -21,7 +21,7 @@ Sitio web de presentación para GeekTechSpace, un proyecto de **servicios inform
 - Asesoramiento de hardware.
 - Orientación para copias de seguridad.
 
-El alcance real, la disponibilidad y el presupuesto deben confirmarse con el cliente antes de aceptar cada trabajo. No se prometen reparaciones especializadas ni recuperación garantizada de datos.
+Estas áreas describen ideas posibles para el futuro. No implican disponibilidad actual ni compromiso de prestación.
 
 ## Ejecutar en local
 
@@ -31,13 +31,13 @@ No requiere instalación ni dependencias:
 2. Abre `index.html` en un navegador.
 3. Opcional: usa Live Server en Visual Studio Code para recarga automática.
 
-## Antes de publicar
+## Antes de una futura actividad comercial
 
-- Verificar que `tradetry@protonmail.com` es la dirección definitiva y está preparada para recibir consultas.
-- Definir qué servicios se prestarán efectivamente, precios, horarios y cobertura geográfica.
-- Confirmar el alcance de la asistencia online y las herramientas que se utilizarán.
-- Añadir los datos identificativos del titular/empresa y los textos legales aplicables en España (por ejemplo, aviso legal, privacidad y cookies cuando corresponda).
-- Si se incorpora un formulario, analítica, mapas, chat o herramientas de terceros, revisar las obligaciones de información, consentimiento y protección de datos antes de activarlos.
+- Determinar la forma jurídica y realizar, cuando corresponda, los registros y trámites necesarios en Alemania.
+- Revisar las obligaciones de identificación legal e información aplicables al sitio web.
+- Preparar aviso legal definitivo, política de privacidad y política de cookies si corresponde.
+- Definir servicios reales, alcance, disponibilidad, precios y proceso de contratación.
+- Revisar las obligaciones de protección de datos antes de añadir formularios, analítica, mapas, chat u otras herramientas de terceros.
 
 ## Tecnologías
 
@@ -45,10 +45,6 @@ No requiere instalación ni dependencias:
 - CSS3
 - JavaScript vanilla
 - Google Fonts (DM Sans y Manrope)
-
-## Estado
-
-Web estática de presentación en desarrollo. El enlace de contacto ya utiliza `tradetry@protonmail.com`. La web sigue en desarrollo y requiere completar la información legal y operativa antes de publicarse.
 
 ## Licencia
 
