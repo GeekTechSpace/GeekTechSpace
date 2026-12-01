@@ -1,18 +1,24 @@
 # GeekTechSpace
 
-Web inicial de GeekTechSpace: una marca de servicios informáticos básicos, soporte técnico y soluciones digitales, presentada en español.
+Sitio web de presentación para GeekTechSpace, un proyecto de **servicios informáticos básicos dirigido al mercado español**. La comunicación y los contenidos de la web están en español.
 
-## Estado
+## Enfoque del proyecto
 
-Primera versión estática (HTML, CSS y JavaScript), adaptable a móviles y escritorio.
+- Modelo: prestación de servicios IT; no incluye tienda ni venta de productos.
+- Mercado inicial: España.
+- Identidad visual: minimalista, clara y profesional.
+- Público: personas que necesitan ayuda con tareas informáticas cotidianas.
 
-## Contenido
+## Servicios presentados
 
-- Presentación de la marca.
-- Servicios de configuración, mantenimiento, software, redes, hardware y copias de seguridad.
-- Sección de tienda preparada para un catálogo futuro.
-- Proceso de atención y preguntas frecuentes.
-- Sección de contacto pendiente de configurar.
+- Puesta a punto básica de ordenadores.
+- Instalación y configuración de software y periféricos.
+- Ayuda con problemas habituales de software.
+- Configuración básica de Wi-Fi y conectividad.
+- Asesoramiento de hardware.
+- Orientación para copias de seguridad.
+
+El alcance real, la disponibilidad y el presupuesto deben confirmarse con el cliente antes de aceptar cada trabajo. No se prometen reparaciones especializadas ni recuperación garantizada de datos.
 
 ## Ejecutar en local
 
@@ -20,25 +26,27 @@ No requiere instalación ni dependencias:
 
 1. Clona o descarga este repositorio.
 2. Abre `index.html` en un navegador.
-
-Para desarrollo, puedes usar la extensión Live Server de Visual Studio Code.
+3. Opcional: usa Live Server en Visual Studio Code para recarga automática.
 
 ## Antes de publicar
 
-- Sustituir `CONTACTO_PENDIENTE` en `index.html` por un correo real y comprobar el enlace.
-- Definir los servicios que realmente se ofrecerán, modalidad de atención y zona geográfica.
-- Añadir precios únicamente cuando estén definidos.
-- Crear un formulario conectado a un servicio de recepción de mensajes si se necesita.
-- Preparar aviso legal, política de privacidad y política de cookies según las herramientas y actividad reales.
-- Añadir fotografías, logotipo definitivo y catálogo de productos con información verificada.
+- Sustituir `CONTACTO_PENDIENTE` en el enlace de correo de `index.html` por una dirección profesional real.
+- Definir qué servicios se prestarán efectivamente, precios, horarios y cobertura geográfica.
+- Determinar si la asistencia será remota, presencial o ambas.
+- Añadir los datos identificativos del titular/empresa y los textos legales aplicables en España (por ejemplo, aviso legal, privacidad y cookies cuando corresponda).
+- Si se incorpora un formulario, analítica, mapas, chat o herramientas de terceros, revisar las obligaciones de información, consentimiento y protección de datos antes de activarlos.
 
 ## Tecnologías
 
 - HTML5
 - CSS3
 - JavaScript vanilla
-- Google Fonts (DM Sans y Space Grotesk)
+- Google Fonts (DM Sans y Manrope)
+
+## Estado
+
+Web estática de presentación en desarrollo. El contacto todavía es un marcador y no debe considerarse listo para producción.
 
 ## Licencia
 
-Pendiente de elección. No se concede todavía una licencia de reutilización a terceros.
+Pendiente de elección.
